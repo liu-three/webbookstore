@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+  <!-- 配置默认访问首页 -->
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+  <!-- 应用全局的ServletContext初始化参数，所有Servlet都可获取 -->
+  <context-param>
+    <param-name>context_email</param-name>
+    <param-value>admin@bookstore.com</param-value>
+  </context-param>
+  <context-param>
+    <param-name>context_telephone</param-name>
+    <param-value>400-123-4567</param-value>
+  </context-param>
+
+  <!-- ServletConfig实验：ConfigDemoServlet配置 -->
+  <servlet>
+    <servlet-name>configDemoServlet</servlet-name>
+    <servlet-class>com.demo.ConfigDemoServlet</servlet-class>
+    <!-- Servlet级别的初始化参数，仅当前Servlet可获取 -->
+    <init-param>
+      <param-name>email</param-name>
+      <param-value>hacker@163.com</param-value>
+    </init-param>
+    <init-param>
+      <param-name>telephone</param-name>
+      <param-value>8899123</param-value>
+    </init-param>
+    <!-- 应用启动时就加载初始化Servlet -->
+    <load-on-startup>1</load-on-startup>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>configDemoServlet</servlet-name>
+    <url-pattern>/configDemo.do</url-pattern>
+  </servlet-mapping>
+  <!-- ServletContext实验：ContextDemoServlet配置 -->
+  <servlet>
+    <servlet-name>contextDemoServlet</servlet-name>
+    <servlet-class>com.demo.ContextDemoServlet</servlet-class>
+    <load-on-startup>2</load-on-startup>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>contextDemoServlet</servlet-name>
+    <url-pattern>/contextDemo.do</url-pattern>
+  </servlet-mapping>
+  <!-- 服务器信息获取Servlet配置 -->
+  <servlet>
+    <servlet-name>serverInfoServlet</servlet-name>
+    <servlet-class>com.demo.serverInfo</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>serverInfoServlet</servlet-name>
+    <url-pattern>/serverInfo.do</url-pattern>
+  </servlet-mapping>
+  <!-- 综合应用：FirstServlet配置 -->
+  <servlet>
+    <servlet-name>firstServlet</servlet-name>
+    <servlet-class>com.demo.FirstServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>firstServlet</servlet-name>
+    <url-pattern>/firstServlet.do</url-pattern>
+  </servlet-mapping>
+
+  <!-- 综合应用：SecondServlet配置 -->
+  <servlet>
+    <servlet-name>secondServlet</servlet-name>
+    <servlet-class>com.demo.SecondServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>secondServlet</servlet-name>
+    <url-pattern>/secondServlet.do</url-pattern>
+  </servlet-mapping>
+  <!-- 实验五：HttpSession会话管理 -->
+  <servlet>
+    <servlet-name>showSessionServlet</servlet-name>
+    <servlet-class>com.demo.ShowSession</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>showSessionServlet</servlet-name>
+    <url-pattern>/showSession</url-pattern>
+  </servlet-mapping>
+  <!-- 实验五：Cookie写入 -->
+  <servlet>
+    <servlet-name>sendCookieServlet</servlet-name>
+    <servlet-class>com.demo.SendCookie</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>sendCookieServlet</servlet-name>
+    <url-pattern>/sendCookie</url-pattern>
+  </servlet-mapping>
+
+  <!-- 实验五：Cookie读取 -->
+  <servlet>
+    <servlet-name>getCookieServlet</servlet-name>
+    <servlet-class>com.demo.GetCookie</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>getCookieServlet</servlet-name>
+    <url-pattern>/getCookie</url-pattern>
+  </servlet-mapping>
+
+  <!-- 实验五：隐藏表单域会话跟踪 -->
+  <servlet>
+    <servlet-name>hiddenFormServlet</servlet-name>
+    <servlet-class>com.demo.HiddenFormServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>hiddenFormServlet</servlet-name>
+    <url-pattern>/hiddenForm</url-pattern>
+  </servlet-mapping>
+</web-app>

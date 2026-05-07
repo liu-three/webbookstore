@@ -1,0 +1,158 @@
+/* 全局样式 */
+body {
+    font-family: "Microsoft Yahei", sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* 头部导航栏样式 - 解决重叠核心 */
+.header {
+    background-color: #fff;
+    border-bottom: 2px solid #d9534f;
+    padding: 15px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    font-size: 28px;
+    margin: 0;
+    line-height: 40px;
+}
+
+.header h1 a {
+    color: #333;
+    text-decoration: none;
+}
+
+.header h1 a:hover {
+    color: #d9534f;
+}
+
+.header .red {
+    color: #d9534f;
+}
+
+/* 导航链接样式 - 解决重叠 */
+.header .links {
+    text-align: right;
+    line-height: 40px;
+}
+
+.header .links a {
+    color: #333;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.header .links a:hover {
+    color: #d9534f;
+}
+
+.header .links span {
+    margin-right: 15px;
+    font-size: 16px;
+    color: #666;
+}
+
+/* 分类菜单样式 */
+.nav-list {
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px;
+}
+
+.nav-list .nav-header {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-list li {
+    margin-bottom: 8px;
+}
+
+.nav-list li a {
+    color: #337ab7;
+    text-decoration: none;
+    display: block;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+.nav-list li a:hover {
+    background-color: #337ab7;
+    color: #fff;
+}
+
+/* 书籍卡片样式 */
+.thumbnail {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+}
+
+.thumbnail:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.thumbnail img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+.thumbnail .caption h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.thumbnail .caption p {
+    font-size: 14px;
+    color: #666;
+    margin: 5px 0;
+}
+
+/* 购物车表格样式 */
+.table th {
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.table td {
+    vertical-align: middle !important;
+}
+
+/* 按钮样式优化 */
+.btn-primary {
+    background-color: #337ab7;
+    border-color: #2e6da4;
+}
+
+.btn-danger {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+}
+
+.btn-success {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+}
