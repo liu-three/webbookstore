@@ -9,7 +9,7 @@ import java.sql.SQLException;
  */
 public class JDBCUtil {
     // MySQL数据库连接信息（替换为你的实际信息）
-    private static final String DB_URL = "jdbc:mysql://localhost:3306/bookstore?useSSL=false&serverTimezone=UTC&characterEncoding=utf8";
+    private static final String DB_URL = "jdbc:mysql://localhost:3306/bookstore?useSSL=false&serverTimezone=UTC&characterEncoding=utf8&allowPublicKeyRetrieval=true";
     private static final String DB_DRIVER = "com.mysql.cj.jdbc.Driver";
     private static final String DB_USER = "root";
     private static final String DB_PASSWORD = "NewPassword123!";

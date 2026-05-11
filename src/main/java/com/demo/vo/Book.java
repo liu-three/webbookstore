@@ -1,8 +1,5 @@
 package com.demo.vo;
 
-/**
- * 书籍实体类，封装书籍数据
- */
 public class Book {
     private int id;
     private String name;
@@ -10,23 +7,12 @@ public class Book {
     private double price;
     private String image;
     private String description;
-    private String category_id;
+    // 🔴 修复：必须是 int 类型，和数据库一致！
+    private int category_id;
 
-    // 空参构造器
     public Book() {}
 
-    // 全参构造器
-    public Book(int id, String name, String author, double price, String image, String description, String category_id) {
-        this.id = id;
-        this.name = name;
-        this.author = author;
-        this.price = price;
-        this.image = image;
-        this.description = description;
-        this.category_id = category_id;
-    }
-
-    // Getter和Setter方法
+    // Getter和Setter
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
     public String getName() { return name; }
@@ -39,6 +25,9 @@ public class Book {
     public void setImage(String image) { this.image = image; }
     public String getDescription() { return description; }
     public void setDescription(String description) { this.description = description; }
-    public String getCategory_id() { return category_id; }
-    public void setCategory_id(String category_id) { this.category_id = category_id; }
+
+    // 🔴 修复：返回 int
+    public int getCategory_id() { return category_id; }
+    // 🔴 修复：参数是 int
+    public void setCategory_id(int category_id) { this.category_id = category_id; }
 }
